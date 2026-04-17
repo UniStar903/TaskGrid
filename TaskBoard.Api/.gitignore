@@ -24,7 +24,7 @@ Thumbs.db
 # Logs
 *.log
 
-# Sensitive configuration
+# Sensitive configuration live here
 appsettings.Development.json
 
 # Temporary files
